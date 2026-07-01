@@ -8,6 +8,7 @@ import { Routes, Route } from "react-router-dom";
 const App = () => {
   return (
     <div>
+      <Login />
       <Routes>
         <Route path="/" element={<Login />} />
         <Route path="/Signup" element={<Signup />} />
